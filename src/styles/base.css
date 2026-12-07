@@ -1,0 +1,219 @@
+/* Direction : DESIGN.md (C · Éditorial). Papier, encre, un seul accent vermillon. */
+:root {
+  --paper: #f4f1ea;
+  --paper-deep: #e9e4d8;
+  --ink: #141414;
+  --ink-soft: #4a463f;
+  --vermilion: #b42f18;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-text: 'Source Serif 4', Georgia, serif;
+  --font-meta: 'JetBrains Mono', ui-monospace, monospace;
+
+  --measure: 62ch;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --page: 78rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 4.5rem;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-text);
+  font-size: 1.125rem;
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  line-height: 1;
+  margin: 0;
+  text-wrap: balance;
+}
+
+p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  transition: text-decoration-color 0.2s ease, color 0.2s ease;
+}
+
+a:hover {
+  text-decoration-color: var(--vermilion);
+  text-decoration-thickness: 2px;
+}
+
+a,
+button,
+summary,
+label[for] {
+  cursor: pointer;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 2px solid var(--vermilion);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+/* Utilitaires partagés */
+.wrap {
+  width: 100%;
+  max-width: var(--page);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.meta {
+  font-family: var(--font-meta);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+.rule {
+  border: 0;
+  height: 1px;
+  background: var(--ink);
+  margin: 0;
+}
+
+.rule--thick {
+  height: 3px;
+}
+
+/* Le court filet vermillon sous les grands titres : l'accent du site. */
+.mark {
+  display: block;
+  width: 3rem;
+  height: 3px;
+  background: var(--vermilion);
+}
+
+.section-label {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  font-family: var(--font-meta);
+  font-size: 0.8125rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  padding-block: 0.75rem 0;
+}
+
+.section-label b {
+  color: var(--vermilion);
+  font-weight: 500;
+}
+
+.link-button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.6rem 1.1rem;
+  border: 1px solid var(--ink);
+  background: transparent;
+  font-family: var(--font-meta);
+  font-size: 0.875rem;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.link-button:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.link-button:active {
+  transform: translateY(1px);
+}
+
+.link-button--solid {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.link-button--solid:hover {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--gutter);
+  top: -4rem;
+  z-index: 20;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 0.6rem 1rem;
+  font-family: var(--font-meta);
+  font-size: 0.875rem;
+}
+
+.skip-link:focus {
+  top: 0.75rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
