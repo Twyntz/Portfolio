@@ -19,7 +19,7 @@ export class ProfileComponent implements AfterViewInit {
     { label: 'Téo Ulgen' },
     { label: `Âge : ${this.age} ans` },
     { label: 'teoulgen.pro@gmail.com', link: 'mailto:teoulgen.pro@gmail.com' },
-    { label: 'Linkedin', link: 'https://www.linkedin.com/in/téo-ulgen-556b7a274/' },
+    { label: 'Linkedin', link: 'https://www.linkedin.com/in/t%C3%A9o-ulgen-25b677203/' },
     { label: 'Github', link: 'https://github.com/Twyntz' }
   ];
 

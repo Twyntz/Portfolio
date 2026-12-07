@@ -27,19 +27,21 @@ export class ParcoursComponent {
   parcoursPro: ParcoursItem[] = [
     {
       year: '2024 – 2026',
-      title: 'Chargé de Développement Informatique',
-      subtitle: 'Groupe Synergie Développement',
+      title: 'Chargé de développement informatique',
+      subtitle: 'Tschoeppe (Groupe Synergie Développement) – Hoerdt',
       logo: 'assets/img/SD.jpg',
       websiteUrl: 'https://synergiedev.fr/',
-      description: 'Maintien et évolution du logiciel de dessin 2D (Java), intégration IA dans les processus (Claude / Gemini).',
-      status: 'CDI',
+      description: 'Référent de Tlive, le configurateur produits en Java, et conception d\'outils métier : commande web, ticketing, supervision et IA générative (Claude).',
+      status: 'Alternance puis CDI',
       missions: [
-        'Maintenance corrective et évolutive du logiciel 2D en Java',
-        'Conteneurisation des services avec Docker',
-        'Prompt engineering : génération de fichiers XML via Claude',
-        'Gestion autonome d\'un service et reporting à la direction'
+        'Tlive : évolutions, correctifs en production, déploiement, portage de la logique de l\'ERP (procédures stockées SQL Server) en Java/H2',
+        'Outils IA avec Claude : génération du XML d\'un portail à partir d\'une photo, agent qui détecte les traductions obsolètes',
+        'Formulaire de commande web relié à l\'ERP : plus aucune ressaisie au service client',
+        'Izicello, outil de ticketing interne (Laravel, Tailwind, GSAP, Docker)',
+        'Supervision des serveurs (Python, Flask) : 100 % du parc supervisé',
+        'Sécurisation du site Tschoeppe Live : migration de PHP 5 vers PHP 8.3'
       ],
-      vision: 'Intégrer Synergie m\'a fait passer d\'un profil junior à un profil senior en responsabilité. Travailler sur du legacy Java m\'a obligé à lire, comprendre et améliorer du code sans filet — une compétence que les formations n\'enseignent pas.',
+      vision: 'Intégrer Tschoeppe m\'a fait passer d\'un profil junior à un profil senior en responsabilité. Travailler sur du legacy Java m\'a obligé à lire, comprendre et améliorer du code sans filet — une compétence que les formations n\'enseignent pas.',
       internalLinks: [
         { label: 'Java',         route: '/competences/java' },
         { label: 'Docker',       route: '/competences/docker' },
@@ -72,19 +74,16 @@ export class ParcoursComponent {
       subtitle: 'Interpane – Hoerdt',
       logo: 'assets/img/interpane.png',
       websiteUrl: 'https://www.agc-interpane.com/fr/',
-      description: 'Migration d\'un logiciel GPAO de PHP 3 vers PHP 8 / Symfony. Introduction du versioning Git et mise en place des bonnes pratiques.',
+      description: 'Refonte complète de la GPAO (logiciel de gestion de production), réécrite de PHP 3 à PHP 8.',
       status: 'Alternant',
       missions: [
-        'Migration complète : PHP 3 → PHP 8 + Symfony',
-        'Gestion du projet de migration de A à Z',
-        'Intégration de GitHub pour le versionning',
-        'Mise en place de standards de code et documentation',
-        'Formation des équipes internes aux nouvelles pratiques'
+        'Réécriture de la GPAO de PHP 3 à PHP 8 (Twig, MySQL) : 85 à 90 % des ~150 pages développées',
+        'Récupération des données de l\'ERP (Informix, via ODBC) et injection dans MySQL',
+        'Tableaux et graphiques de production (Chart.js, DataTables), éditions PDF (FPDF)'
       ],
       vision: 'Interpane m\'a appris ce que signifie prendre en charge un projet en totale autonomie. Voir un logiciel vieillissant reprendre vie grâce à des choix techniques modernes reste l\'une de mes plus grandes fiertés.',
       internalLinks: [
-        { label: 'PHP',          route: '/competences/php' },
-        { label: 'Angular',      route: '/competences/angular' }
+        { label: 'PHP',          route: '/competences/php' }
       ]
     }
   ];
@@ -92,7 +91,7 @@ export class ParcoursComponent {
   parcoursScolaire: ParcoursItem[] = [
     {
       year: '2023 – 2025',
-      title: 'Master Expert en Ingénierie Logicielle',
+      title: 'Mastère Expert en ingénierie du logiciel (diplômé en 2026)',
       subtitle: 'ISCOD',
       logo: 'assets/img/iscod.png',
       websiteUrl: 'https://www.iscod.fr/',

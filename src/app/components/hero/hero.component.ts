@@ -17,9 +17,9 @@ export class HeroComponent implements AfterViewInit {
   @ViewChild('typewriter', { static: false }) typewriter!: ElementRef;
 
   roles = [
-    'Étudiant en ingénierie logicielle',
-    'Développeur Full Stack',
-    'Développeur Logiciel'
+    'Développeur Fullstack',
+    'Ingénieur logiciel',
+    'Disponible immédiatement'
   ];
   currentRoleIndex = 0;
 
