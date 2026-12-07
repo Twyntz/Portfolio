@@ -180,8 +180,11 @@ onBeforeUnmount(() => killAll(tweens))
 
 .cover__line {
   display: block;
-  overflow: hidden;
   padding-bottom: 0.06em;
+}
+
+.cover__line.is-masked {
+  overflow: hidden;
 }
 
 .cover__line > span {

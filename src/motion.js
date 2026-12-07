@@ -7,8 +7,19 @@ export const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: r
 
 // Les lignes du grand titre montent une fois : c'est le point focal de la page.
 export function revealTitle(lines) {
-  if (reducedMotion() || !lines.length) return
-  gsap.from(lines, { yPercent: 105, duration: 0.8, ease: 'power3.out', stagger: 0.12 })
+  if (!lines.length) return
+  const masks = Array.from(lines, (line) => line.parentElement)
+  if (reducedMotion()) return
+  // Le masque ne sert que pendant la montée : ensuite on le retire, sinon il rogne
+  // les jambages (g) et la pente de l'italique.
+  masks.forEach((m) => m.classList.add('is-masked'))
+  gsap.from(lines, {
+    yPercent: 105,
+    duration: 0.8,
+    ease: 'power3.out',
+    stagger: 0.12,
+    onComplete: () => masks.forEach((m) => m.classList.remove('is-masked'))
+  })
 }
 
 // Les filets se tracent à l'arrivée de chaque rubrique, comme une page qu'on tourne.
